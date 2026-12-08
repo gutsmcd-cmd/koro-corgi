@@ -7,7 +7,7 @@ const store = {
   get: (k: string, d: string) => localStorage.getItem('koro-' + k) ?? d,
   set: (k: string, v: string) => localStorage.setItem('koro-' + k, v),
 };
-let lang = store.get('lang', 'ja') as Lang;
+let lang = store.get('lang', 'en') as Lang;
 let big = store.get('big', '0') === '1';
 let sound = store.get('sound', '0') === '1';
 let mode = store.get('mode', 'all') as 'all' | 'one'; // all = play all films in a loop, one = repeat this film
